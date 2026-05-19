@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-05-12T20:35:13.673455",
+  "results": [
+    {
+      "question": "什么是RAG？",
+      "answer": "## RAG 定义\n1. RAG（Retrieval-Augmented Generation，检索增强生成）是一种结合外部知识库的 AI 技术。[来源: 文件1]\n2. 分块质量直接决定RAG效果，是最关键的预处理步骤。[来源: 文件2]\n## 关系与趋势\n1. 在现代趋势中，RAG 作为 Agent 的一个工具（知识检索工具）。[来源: 文件3, 文件4]",
+      "metrics": {
+        "length": 0.8,
+        "structure": 0.8,
+        "citation": 0.8,
+        "language": 0.9,
+        "completeness": 0.3,
+        "redundancy": 0.4
+      },
+      "overall_score": 0.6666666666666666
+    },
+    {
+      "question": "RAG和微调有什么区别？",
+      "answer": "## 关键区别\n1. RAG 是一种结合外部知识库的 AI 技术，通过检索增强生成；而微调是调整预训练模型参数以适应特定任务。[来源: 文件2, 文件5]\n2. RAG 侧重于利用外部数据提升回答质量与准确性；微调则关注于优化模型在具体任务上的表现。[来源: 文件5]\n根据现有资料无法确定RAG和微调之间的直接对比，因为它们解决的问题侧重点不同。",
+      "metrics": {
+        "length": 0.8,
+        "structure": 0.8,
+        "citation": 0.8,
+        "language": 0.9,
+        "completeness": 0.3,
+        "redundancy": 0.7
+      },
+      "overall_score": 0.7166666666666667
+    },
+    {
+      "question": "如何优化RAG的检索效果？",
+      "answer": "## 如何优化RAG的检索效果\n1. **提高分块质量**：分块的质量直接影响到RAG的效果，因此在预处理阶段应确保文档被正确地分割成合适的片段。[来源: 文件3]\n2. **动态评估检索结果**：使用`Corrective RAG`技术可以动态评估检索文档的相关性，并决定是否需要补充搜索。这有助于提高生成内容的质量和准确性。[来源: 文件2]\n## 核心概念\n1. RAG（Retrieval-A",
+      "metrics": {
+        "length": 1.0,
+        "structure": 0.8,
+        "citation": 1.0,
+        "language": 0.9,
+        "completeness": 0.9,
+        "redundancy": 0.4
+      },
+      "overall_score": 0.8333333333333334
+    }
+  ]
+}

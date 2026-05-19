@@ -1,0 +1,110 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <title>RAG 评估报告</title>
+        <style>
+            body { font-family: 'Microsoft YaHei', sans-serif; margin: 40px; }
+            h1 { color: #2c3e50; border-bottom: 3px solid #3498db; padding-bottom: 10px; }
+            h2 { color: #34495e; margin-top: 30px; }
+            .summary { background: #ecf0f1; padding: 20px; border-radius: 8px; margin: 20px 0; }
+            table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+            th { background: #3498db; color: white; padding: 12px; text-align: left; }
+            td { padding: 10px; border-bottom: 1px solid #ddd; }
+            .score-high { background: #d5f4e6; }
+            .score-medium { background: #fff3cd; }
+            .score-low { background: #f8d7da; }
+            .metric { display: inline-block; margin: 5px; padding: 5px 10px; border-radius: 4px; }
+        </style>
+    </head>
+    <body>
+        <h1>🧠 Second Brain RAG 评估报告</h1>
+        <div class="summary">
+            <p><strong>生成时间:</strong> 2026-05-12</p>
+            <p><strong>测试用例:</strong> 5 个</p>
+            <p><strong>平均得分:</strong> 0.89</p>
+        </div>
+
+        <h2>📊 详细评分</h2>
+        <table>
+            <tr>
+                <th>问题</th>
+                <th>综合</th>
+                <th>长度</th>
+                <th>结构</th>
+                <th>引用</th>
+                <th>语言</th>
+                <th>完整</th>
+                <th>冗余</th>
+            </tr>
+    
+            <tr class="score-high">
+                <td>什么是RAG？</td>
+                <td><strong>0.92</strong></td>
+                <td>0.80</td>
+                <td>0.80</td>
+                <td>1.00</td>
+                <td>0.90</td>
+                <td>1.00</td>
+                <td>1.00</td>
+            </tr>
+        
+            <tr class="score-high">
+                <td>RAG和微调有什么区别？</td>
+                <td><strong>0.95</strong></td>
+                <td>1.00</td>
+                <td>0.80</td>
+                <td>1.00</td>
+                <td>0.90</td>
+                <td>1.00</td>
+                <td>1.00</td>
+            </tr>
+        
+            <tr class="score-high">
+                <td>如何优化RAG的检索效果？</td>
+                <td><strong>0.95</strong></td>
+                <td>1.00</td>
+                <td>0.80</td>
+                <td>1.00</td>
+                <td>0.90</td>
+                <td>1.00</td>
+                <td>1.00</td>
+            </tr>
+        
+            <tr class="score-high">
+                <td>RAG有哪些应用场景？</td>
+                <td><strong>0.84</strong></td>
+                <td>0.80</td>
+                <td>0.80</td>
+                <td>0.80</td>
+                <td>0.90</td>
+                <td>0.75</td>
+                <td>1.00</td>
+            </tr>
+        
+            <tr class="score-medium">
+                <td>向量数据库和关系数据库有什么区别？</td>
+                <td><strong>0.79</strong></td>
+                <td>0.80</td>
+                <td>0.80</td>
+                <td>0.50</td>
+                <td>0.90</td>
+                <td>0.75</td>
+                <td>1.00</td>
+            </tr>
+        
+        </table>
+
+        <h2>📈 评估维度说明</h2>
+        <ul>
+            <li><strong>回答长度:</strong> 信息密度控制，200-400字最佳</li>
+            <li><strong>结构化程度:</strong> Markdown标题、数字列表、分段清晰</li>
+            <li><strong>引用完整性:</strong> 每个观点标注来源，防止幻觉</li>
+            <li><strong>语言质量:</strong> 中文流畅，技术术语保留英文</li>
+            <li><strong>回答完整性:</strong> 覆盖问题核心概念</li>
+            <li><strong>冗余度:</strong> 内容精炼，无重复信息</li>
+        </ul>
+    </body>
+    </html>
+    

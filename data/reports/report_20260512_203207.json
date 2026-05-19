@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-05-12T20:32:52.800153",
+  "results": [
+    {
+      "question": "什么是RAG？",
+      "answer": "## RAG 解释\n1. RAG（Retrieval-Augmented Generation）是一种结合外部知识库的 AI 技术。[来源: 文件1]\n2. 它能够帮助大语言模型克服训练数据截止、幻觉问题等固有局限，提供更准确和可信的答案。[来源: 文件4]",
+      "metrics": {
+        "length": 0.8,
+        "structure": 0.8,
+        "citation": 0.8,
+        "language": 0.9,
+        "completeness": 0.3,
+        "redundancy": 0.7
+      },
+      "overall_score": 0.7166666666666667
+    },
+    {
+      "question": "RAG和微调有什么区别？",
+      "answer": "## 关键区别\n1. RAG 是一种结合外部知识库的 AI 技术，通过检索增强生成，解决大语言模型的知识截止、幻觉等问题；而微调则是对已有模型进行参数调整以适应特定任务或领域。[来源: 文件2, 文件3]\n2. RAG 更注重于提供准确和最新的信息支持，通过外部知识库的接入来提升模型的回答质量；微调则侧重于优化模型在特定场景下的性能表现。[来源: 文件3]",
+      "metrics": {
+        "length": 0.8,
+        "structure": 0.8,
+        "citation": 0.8,
+        "language": 0.9,
+        "completeness": 0.3,
+        "redundancy": 0.7
+      },
+      "overall_score": 0.7166666666666667
+    },
+    {
+      "question": "如何优化RAG的检索效果？",
+      "answer": "## 如何优化RAG的检索效果\n1. **提升分块质量**：这是最核心的预处理步骤，直接决定RAG的效果。可以通过改进文档分块算法来提高信息提取的质量和效率。[来源: 文件3]\n2. **动态评估检索结果**：使用 `Corrective RAG` 技术可以实时评估检索文档的相关性，并根据需要进行补充搜索。这有助于提高生成内容的准确性和相关性。[来源: 文件2]\n## 核心概念\n1. RAG 是一",
+      "metrics": {
+        "length": 1.0,
+        "structure": 0.8,
+        "citation": 1.0,
+        "language": 0.9,
+        "completeness": 0.9,
+        "redundancy": 0.4
+      },
+      "overall_score": 0.8333333333333334
+    }
+  ]
+}
