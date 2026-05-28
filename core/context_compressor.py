@@ -39,23 +39,22 @@ class ContextCompressor:
         if not documents:
             return []
 
-        # 策略1：如果总长度不大，直接返回
         total_length = sum(len(d.page_content) for d in documents)
         if total_length <= max_length:
             return documents
 
-        # 策略2：逐文档压缩
         compressed = []
         remaining_length = max_length
+        remaining_docs = len(documents)  # 剩余文档数
 
-        for doc in documents:
+        for i, doc in enumerate(documents):
             if remaining_length <= 0:
                 break
 
-            # 计算该文档的配额
+            # 修复：用剩余长度除以剩余文档数
             doc_quota = min(
                 len(doc.page_content),
-                remaining_length // len(documents)
+                remaining_length // remaining_docs
             )
 
             # 提取关键内容
@@ -72,6 +71,7 @@ class ContextCompressor:
                 )
                 compressed.append(compressed_doc)
                 remaining_length -= len(key_content)
+                remaining_docs -= 1  # 剩余文档数减1
 
         return compressed
 
